@@ -1,0 +1,58 @@
+{
+  "notes": [
+    {
+      "filename": "Spacing-Effect.md",
+      "title": "Spacing Effect",
+      "content": "# Spacing Effect\n\nThe spacing effect demonstrates that distributing practice over time produces stronger long-term retention than massed (cramming) practice.\n\n- Related: [[Forgetting-Curve]], [[Spaced-Repetition-Systems]]",
+      "frontmatter": {
+        "tags": ["learning", "memory", "cognitive-science"],
+        "created": "2025-12-01"
+      },
+      "wikilinks": ["Forgetting-Curve", "Spaced-Repetition-Systems"],
+      "isAtomic": true
+    },
+    {
+      "filename": "Forgetting-Curve.md",
+      "title": "Forgetting Curve",
+      "content": "# Forgetting Curve\n\nEbbinghaus's forgetting curve shows that memory decays exponentially without review. The rate of forgetting is steepest immediately after learning.\n\n- Related: [[Spacing-Effect]], [[Spaced-Repetition-Systems]]",
+      "frontmatter": {
+        "tags": ["learning", "memory", "psychology"],
+        "created": "2025-12-01"
+      },
+      "wikilinks": ["Spacing-Effect", "Spaced-Repetition-Systems"],
+      "isAtomic": true
+    },
+    {
+      "filename": "Spaced-Repetition-Systems.md",
+      "title": "Spaced Repetition Systems",
+      "content": "# Spaced Repetition Systems\n\nSRS tools like Anki schedule reviews at increasing intervals using algorithms like SM-2. They exploit the [[Spacing-Effect]] to optimize retention.\n\n- Related: [[Forgetting-Curve]], [[Long-Term-Potentiation]]",
+      "frontmatter": {
+        "tags": ["learning", "tools", "anki"],
+        "created": "2025-12-01"
+      },
+      "wikilinks": ["Spacing-Effect", "Forgetting-Curve", "Long-Term-Potentiation"],
+      "isAtomic": true
+    },
+    {
+      "filename": "Long-Term-Potentiation.md",
+      "title": "Long-Term Potentiation",
+      "content": "# Long-Term Potentiation\n\nLTP is a neuroscience mechanism where repeated stimulation strengthens synaptic connections. Combined with synaptic consolidation during sleep, it provides the biological basis for why [[Spaced-Repetition-Systems]] work.",
+      "frontmatter": {
+        "tags": ["neuroscience", "memory", "biology"],
+        "created": "2025-12-01"
+      },
+      "wikilinks": ["Spaced-Repetition-Systems"],
+      "isAtomic": true
+    }
+  ],
+  "moc": {
+    "filename": "MOC-Memory-and-Learning.md",
+    "title": "Memory and Learning",
+    "content": "# Memory and Learning\n\n- [[Spacing-Effect]]\n- [[Forgetting-Curve]]\n- [[Spaced-Repetition-Systems]]\n- [[Long-Term-Potentiation]]",
+    "frontmatter": {
+      "tags": ["MOC", "learning", "memory"],
+      "created": "2025-12-01"
+    },
+    "links": ["Spacing-Effect", "Forgetting-Curve", "Spaced-Repetition-Systems", "Long-Term-Potentiation"]
+  }
+}
